@@ -1,0 +1,241 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<style>
+
+    body {
+        background: linear-gradient(45deg, purple, black, #171a4a);
+    }
+
+    .servicios {
+        /* background-color: gray; */
+
+        display: flex;
+        justify-content: space-around;
+        padding-bottom: 12vh;
+        flex-wrap: wrap;
+    }
+
+    .servicio {
+        color: white;
+        padding: 3rem;
+        background: linear-gradient(45deg, purple, #0a2069);
+        border-radius: 15px;
+        transition: scale 0.5s ease;
+    }
+
+        .servicio:hover {
+            scale: 1.1;
+        }
+
+
+    .submain-container {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+    }
+
+    .info {
+        color: white;
+        padding: 3rem;
+        background: linear-gradient(45deg, purple, #0a2069);
+        border-radius: 15px;
+        transition: scale 0.5s ease;
+        margin: 5vh;
+        text-align: center;
+        width: 30vw 20vh;
+    }
+
+        .info:hover {
+            scale: 1.1;
+        }
+
+    .text-center {
+        padding-bottom: 5rem;
+        color: white;
+    }
+
+    footer {
+        background-color: white;
+    }
+
+    /* ------------------------------------ */
+    /* NUEVOS ESTILOS PARA EL FORMULARIO */
+    /* ------------------------------------ */
+    .registro-container {
+        display: flex;
+        justify-content: center;
+        padding: 10vh 0;
+    }
+
+    .form-registro {
+        background: linear-gradient(135deg, #171a4a, black);
+        padding: 40px;
+        border-radius: 10px;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        width: 400px;
+        color: white;
+    }
+
+        .form-registro h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #ff00ff; /* Morado brillante */
+        }
+
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="email"],
+        .form-group input[type="password"],
+        /* Se añade el input[type="tel"] para el teléfono */
+        .form-group input[type="tel"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ff00ff;
+            border-radius: 5px;
+            background-color: #333;
+            color: white;
+            box-sizing: border-box;
+        }
+
+    .btn-submit {
+        display: block;
+        width: 100%;
+        padding: 10px;
+        background-color: #ff00ff; /* Morado brillante */
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: bold;
+        transition: background-color 0.3s ease;
+    }
+
+        .btn-submit:hover {
+            background-color: #cc00cc;
+        }
+</style>
+
+<div class="text-center">
+    <h1 class="display-4" style="color: white">Nuestros servicios</h1>
+</div>
+
+<div class="servicios">
+    <div class="servicio">
+
+        <p>Servicio de instalacion de aplicaciones.</p>
+        <h5>✅ Servicio para Mérida</h5>
+        <h5>✅ Instalación virtual</h5>
+        <h5>✅ Instalación fisica</h5>
+        <h5>✅ Microsoft Office 2021 $550</h5>
+        <h5>✅ Windows 10 Home/Pro $550</h5>
+        <h5>✅ Windows 11 Home/Pro $550</h5>
+
+    </div>
+
+    <div class="servicio">
+
+        <p>Servicios de reparacion de hardware</p>
+        <h5>⭐ Formateó de equipos $350</h5>
+        <h5>⭐ Windows desde cero $350</h5>
+        <h5>⭐ Mantenimiento $550 - $700</h5>
+        <h5>
+            ⭐ Actualización a Windows 10
+            <h5>
+                <h5>⭐ Windows 11 $350</h5>
+
+    </div>
+</div>
+
+<hr>
+
+<div>
+    <h1 style="text-align: center; color: white; padding-top: 3vh;">¿Por que elegirnos?</h1>
+</div>
+
+<div class="submain-container">
+
+    <div class="info">
+        <div>
+            <img src="~/Images/money.png" alt="Alternate Text" style="width: 25vh; height: 20vh; " />
+        </div>
+        <div class="bloque-info">
+            <p><strong>Precios Accesibles</strong></p>
+            <p>Ofrecemos precios economicos, competitivos y accesibles para nuestra clientela.</p>
+        </div>
+    </div>
+
+    <div class="info">
+        <div>
+            <img src="~/Images/Tecnico.png" alt="Alternate Text" style="width: 20vh; height: 20vh; " />
+        </div>
+        <div class="bloque-info">
+            <p><strong>Precios Accesibles</strong></p>
+            <p>Ofrecemos precios economicos, competitivos y accesibles para nuestra clientela.</p>
+        </div>
+    </div>
+
+    <div class="info">
+        <div>
+            <img src="~/Images/Domicilio.png" alt="Alternate Text" style="width: 20vh; height: 20vh; " />
+        </div>
+        <div class="bloque-info">
+            <p><strong>Precios Accesibles</strong></p>
+            <p>Ofrecemos precios economicos, competitivos y accesibles para nuestra clientela.</p>
+        </div>
+    </div>
+</div>
+
+<hr>
+<h1 style="text-align: center; color: white; padding-top: 3vh;"> ## 📋 Registro de Nuevos Usuarios</h1>
+
+<div class="registro-container">
+    <form method="post" class="form-registro">
+        <h2>Crear Cuenta de Cliente</h2>
+
+        <div class="form-group">
+            <label for="Nombre">Nombre:</label>
+            <input type="text" id="Nombre" name="Nombre" required />
+        </div>
+
+        <div class="form-group">
+            <label for="Apellido">Apellido:</label>
+            <input type="text" id="Apellido" name="Apellido" required />
+        </div>
+
+        <div class="form-group">
+            <label for="Email">Correo Electrónico:</label>
+            <input type="email" id="Email" name="Email" required />
+        </div>
+
+        <div class="form-group">
+            <label for="Telefono">Teléfono:</label>
+            <input type="tel" id="Telefono" name="Telefono" required />
+        </div>
+
+        <div class="form-group">
+            <label for="Direccion">Dirección:</label>
+            <input type="text" id="Direccion" name="Direccion" required />
+        </div>
+
+        <div class="form-group">
+            <label for="Contrasena">Contraseña:</label>
+            <input type="password" id="Contrasena" name="Contrasena" required />
+        </div>
+
+        <button type="submit" class="btn-submit">Registrarse</button>
+    </form>
+</div>
